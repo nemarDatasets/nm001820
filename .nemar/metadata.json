@@ -1,0 +1,86 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Stefano Lasaponara": {
+      "orcid": "0000-0001-5325-2621",
+      "affiliations": [
+        {
+          "name": "Dipartimento di Psicologia 39, Università degli Studi di Roma \"La Sapienza\", Via dei Marsi 78, Roma, 00185, Italy"
+        }
+      ]
+    },
+    "Marianna D'Onofrio": {},
+    "Mario Pinto": {},
+    "Marilena Aiello": {},
+    "Michele Pellegrino": {},
+    "Gabriele Scozia": {},
+    "Marzia De Lucia": {},
+    "Fabrizio Doricchi": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.6223150",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.neulet.2021.136097",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001820",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001820",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Individual EEG profiling of attention deficits in left spatial neglect: A pilot study",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "1005 MB (29 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw EEG dataset of 28 BrainVision recordings from 15 participants (healthy controls, patients with left spatial neglect, and right brain-damaged patients without neglect) performing a central spatial cueing task. Recordings use 64 channels (62 EEG, 2 EOG) at 250 Hz. The dataset supports individual-level EEG profiling of attention deficits in left spatial neglect and is a BIDS conversion of a Zenodo archive.",
+  "methods_description": "Recordings were acquired with a Brain Products BrainVision system using a 10-10 montage, a left mastoid (M1) online reference, and 250 Hz sampling. Participants pressed a button for lateral targets and withheld responses on catch trials in a spatial cueing task. The reported amplifier band-pass was 0.01-60 Hz with a 50 Hz notch, although the recorder comments list different settings.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "spatial neglect"
+    },
+    {
+      "term": "attention"
+    },
+    {
+      "term": "spatial cueing task"
+    },
+    {
+      "term": "stroke"
+    },
+    {
+      "term": "right brain damage"
+    }
+  ],
+  "source_hash": "a732352f38d7c33127655f23c0ae3e61acbb63ac02cfebefe834e3d25577f852"
+}
