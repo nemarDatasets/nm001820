@@ -1,0 +1,15 @@
+{
+  "trial_type": {
+    "Description": "BrainVision marker type",
+    "Levels": {
+      "stimulus": "Stimulus marker in the source file",
+      "segment": "Start of a recording segment"
+    }
+  },
+  "value": {
+    "Description": "Original stimulus code without spaces. The source does not document a code-to-condition key."
+  },
+  "sample": {
+    "Description": "Zero-based sample index in the signal file."
+  }
+}

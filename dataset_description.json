@@ -1,0 +1,30 @@
+{
+  "Name": "Individual EEG profiling of attention deficits in left spatial neglect: A pilot study",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Stefano Lasaponara",
+    "Marianna D'Onofrio",
+    "Mario Pinto",
+    "Marilena Aiello",
+    "Michele Pellegrino",
+    "Gabriele Scozia",
+    "Marzia De Lucia",
+    "Fabrizio Doricchi"
+  ],
+  "License": "CC-BY-4.0",
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/6223150",
+      "DOI": "10.5281/zenodo.6223150",
+      "Version": "1"
+    }
+  ],
+  "EthicsApprovals": [
+    "Patients and controls gave their informed consent for participating in the study that the Institutional Ethical Committee approved of the Fondazione Santa Lucia IRCCS (Rome, Italy)."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neulet.2021.136097"
+  ]
+}

@@ -1,0 +1,3 @@
+1.0.0	2026-12-26
+  - Converted 28 complete BrainVision recordings from Zenodo 10.5281/zenodo.6223150 to BIDS.
+  - Removed acquisition timestamps, separated the three cohorts and exported event tables.

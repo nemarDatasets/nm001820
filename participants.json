@@ -1,0 +1,13 @@
+{
+  "participant_id": {
+    "Description": "Unique participant label in this dataset."
+  },
+  "group": {
+    "Description": "Study cohort from the source group label.",
+    "Levels": {
+      "control": "Healthy control",
+      "neglect": "Right brain damage with left spatial neglect",
+      "withoutNeglect": "Right brain damage without left spatial neglect"
+    }
+  }
+}

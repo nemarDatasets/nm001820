@@ -1,0 +1,15 @@
+{
+  "TaskName": "spatialCueing",
+  "TaskDescription": "Detect lateral visual targets following central cues and withhold responses on catch trials.",
+  "Manufacturer": "Brain Products",
+  "SoftwareVersions": "Brain Vision Recorder",
+  "SamplingFrequency": 250,
+  "EEGReference": "Left mastoid (M1) for scalp channels, as reported in the paper",
+  "EEGPlacementScheme": "10-10",
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "EEGChannelCount": 62,
+  "EOGChannelCount": 2,
+  "RecordingDuration": 2311.14,
+  "RecordingType": "discontinuous"
+}
