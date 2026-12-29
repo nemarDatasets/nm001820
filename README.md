@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001820-blue)](https://doi.org/10.82901/nemar.nm001820)
+
 # Individual EEG profiling of attention deficits in left spatial neglect: A pilot study
 
 This raw EEG dataset contains 28 BrainVision recordings from 15 participants performing a spatial cueing task. It covers all complete recordings in the authors’ archive, a subset of the 18 participants described in the paper.
